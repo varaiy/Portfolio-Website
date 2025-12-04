@@ -1,0 +1,23 @@
+.footer {
+  background: var(--bg-dark);
+  color: white;
+  padding: 2rem 20px;
+  text-align: center;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.9;
+}
+
+.footer-subtext {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
